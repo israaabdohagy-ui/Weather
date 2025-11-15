@@ -1,0 +1,36 @@
+/* glovel sitting */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+  width: 85%;
+}
+img {
+    width: 100%;
+}ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+/* end glovel sitting */
+/* NAVBAR */
+#forecastContainer .forecast-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    
+}
+#forecastContainer .forecast-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+body{
+background: linear-gradient(to right, #001f3f, #3f7dbb, #001f3f) !important;
+ }
+.card:hover {
+transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.6); /* توهج أزرق */
+}
+

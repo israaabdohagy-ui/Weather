@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Weather</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/index.css">
+
+</head>
+<body>
+<div class="container py-5">
+    <h1 class="text-center mb-4" style="color: rgb(0, 0, 0);"  > My <span style="color: rgb(22, 10, 94);"> Weather </span>App ☀️</h1>
+    
+    <!-- Search -->
+    <div class="row mb-4 justify-content-center">
+        <div class="col-12 col-md-6">
+            <div class="input-group">
+                <input type="text" class="form-control rounded-pill" style="box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);" placeholder="Enter city..." id="cityInput">
+                <button class="btn btn-outline-primary px-4 py-2 ms-2 " style="border-radius: 20px;" id="searchBtn">Search</button>
+            </div>
+        </div>
+    </div>
+    <!-- Current Weather -->
+    <div id="currentWeather" class="mb-5 d-none">
+        <div class="card text-white bg-transparent mb-4 shadow-lg border-5">
+            <div class="card-body text-center">
+                <h2 id="cityName" class="fw-bold"></h2>
+                <img id="currentIcon" src="" alt="Weather Icon" class="mb-3" style="width:80px;">
+                <h3 id="currentTemp"></h3>
+                <p id="currentCondition" class="fs-5"></p>
+                <p id="currentMinMax"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Forecast -->
+    <div class="row" id="forecastContainer"></div>
+</div>
+
+
+
+<!-- ---------------------------------------------------------START ECMA(JAVA SCRIPT)----------------------------------------------- -->
+  <script src="./js/bootstrap.bundle.js"></script>
+  <!-- Load library from the CDN -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="./js/index.js"></script>
+
+  <!-- end js -->
+</body>
+</html>
